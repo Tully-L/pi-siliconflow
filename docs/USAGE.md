@@ -18,7 +18,7 @@
 ```bash
 # 下载仓库
 git clone https://github.com/Tully-L/pi-siliconflow.git
-cd tully-claude-skills
+cd pi-siliconflow
 
 # 一键配置（填入你的卡密）
 bash scripts/setup-pi-siliconflow.sh sk-你的卡密
