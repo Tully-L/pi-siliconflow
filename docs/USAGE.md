@@ -1,7 +1,7 @@
 # pi + 硅基流动 一键配置包
 
 > 配套公众号文章《DeepSeek 已经很便宜，但换到硅基流动又省了一截》的使用说明。
-> 仓库：https://github.com/Tully-L/tully-claude-skills
+> 仓库：https://github.com/Tully-L/pi-siliconflow
 
 ## 你需要准备的
 
@@ -17,7 +17,7 @@
 
 ```bash
 # 下载仓库
-git clone https://github.com/Tully-L/tully-claude-skills.git
+git clone https://github.com/Tully-L/pi-siliconflow.git
 cd tully-claude-skills
 
 # 一键配置（填入你的卡密）
